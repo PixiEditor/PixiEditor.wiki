@@ -1,0 +1,50 @@
+# Shortcuts
+
+There are many shortcuts in PixiEditor, you can find most of them here.
+
+## Tools
+
+* `B` - Pen
+* `E` - Earser
+* `O` - ColorPicker
+* `R` - Rectangle
+* `C` - Circle
+* `L` - Line
+* `G`, - Bucket
+* `U` - Brightness
+* `V` - Move
+* `M` Select
+
+## Editor
+
+* `X` - Swap Colors
+* `Ctrl + Z` - Undo
+* `Ctrl + Y` - Redo
+* `Ctrl + A` - Select All
+* `Ctrl + D` - Deselect
+* `Ctrl + C` - Copy Selection
+* `Ctrl + V` - Paste
+* `Ctrl + J` - Duplicate Selection
+* `Ctrl + X` - Cut Selection
+* `Delete` - Delete selected pixels
+* `Ctrl + Shift + I` - Resize Document
+* `Ctrl + Shift + C` - Resize Canvas
+
+## File
+
+* `O` - Open New File
+* `Ctrl + Shift + Alt + S` - Export File
+* `Ctrl + S` - Save File
+* `Ctrl + Shift + S` - Save File as...
+* `Ctrl + N` - Open File
+
+
+## Tools specific shortcuts
+
+### Shape Tools
+
+* `Left Mouse Button + Shift` - makes shape even
+
+### Move Tool
+
+* `Left Mouse Button + Ctrl` - Move All Layers
