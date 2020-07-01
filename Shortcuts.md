@@ -17,6 +17,8 @@ There are many shortcuts in PixiEditor, you can find most of them here.
 
 ## Editor
 
+* `Shift + Left Mouse Button` - Move Viewport
+* `Scroll Wheel` - Zoom Viewport
 * `X` - Swap Colors
 * `Ctrl + Z` - Undo
 * `Ctrl + Y` - Redo
@@ -43,11 +45,11 @@ There are many shortcuts in PixiEditor, you can find most of them here.
 
 ### Shape Tools
 
-* `Left Mouse Button + Shift` - makes shape even
+* `Left Mouse Button + Shift` - Makes shape even
 
 ### Move Tool
 
-* `Left Mouse Button + Ctrl` - Move All Layers
+* `Left Mouse Button + Ctrl` - Move all Layers
 
 ### Brightness Tool
 
