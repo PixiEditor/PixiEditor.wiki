@@ -48,3 +48,7 @@ There are many shortcuts in PixiEditor, you can find most of them here.
 ### Move Tool
 
 * `Left Mouse Button + Ctrl` - Move All Layers
+
+### Brightness Tool
+
+* `Left Mouse Button + Ctrl` - Darken pixel
