@@ -1,3 +1,10 @@
 Welcome to the PixiEditor wiki!
 
-Want to work on source code? [Start here](https://github.com/PixiEditor/PixiEditor/wiki/Start-here) 
+# Help
+
+Didn't found solution to your problem? Feel free to ask us on [Discord](https://discord.com/invite/qSRMYmq)
+
+# Contribute
+
+Want to work on source code? [Start here](https://github.com/PixiEditor/PixiEditor/wiki/Start-here)
+
