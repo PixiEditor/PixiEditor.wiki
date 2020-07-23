@@ -99,7 +99,7 @@ This argument is a Layer that was selected as active while drawing. It **should*
 
 ### mouseMove
 
-This argument contains an array of mouse positions since mouse click. So first (click) positon is `mouseMove[0]` and latest is `mouseMove[mouseMove.Length - 1]`, or as I like it more `mouseMove[^1]`.
+This argument contains an array of mouse positions since mouse click. So latest mouse positon is `mouseMove[0]` and start (click) is `mouseMove[mouseMove.Length - 1]`, or as I like it more `mouseMove[^1]`.
 
 ### color
 
@@ -107,7 +107,7 @@ This argument is a color that is used while drawing (Primary Color).
 
 ## Implementation
 
-We want to draw a _single_ pixel on a position where the user clicked. So we need to take the recent mouse position and color and return the change there.
+We want to draw a _single_ pixel on a position where the user clicked (is holding mouse). So we need to take the recent mouse position and color and return the change there.
 
 Our code will look like this:
 
@@ -120,14 +120,14 @@ using System.Windows.Media;
 
 namespace PixiEditor.Models.Tools.Tools
 {
-    public class SinglePixelTool : BitmapOperationTool
+     public class SinglePixelTool : BitmapOperationTool
     {
         public override ToolType ToolType => ToolType.SinglePixel;
 
         public override LayerChange[] Use(Layer layer, Coordinates[] mouseMove, Color color)
         {
-            Coordinates mouseClick = mouseMove[^1];
-            return Only(GetPixelChange(mouseClick, color), layer);
+            Coordinates latestPosition = mouseMove[0];
+            return Only(GetPixelChange(latestPosition, color), layer);
         }
 
         public BitmapPixelChanges GetPixelChange(Coordinates mouseClick, Color color)
@@ -145,7 +145,7 @@ namespace PixiEditor.Models.Tools.Tools
 return new[] { new LayerChange(changes, layerIndex) };
 ``` 
 
-`BitmapPixelChanges.FromSingleColoredArray` returns a BitmapPixelChanges that are single-colored. This class is used store changed pixels.
+`BitmapPixelChanges.FromSingleColoredArray` returns a BitmapPixelChanges that are single-colored. This class is used to store changed pixels.
 
 # Adding the tool to the editor
 
