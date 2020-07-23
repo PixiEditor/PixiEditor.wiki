@@ -18,6 +18,10 @@ Most important is the MVVM design pattern. Separating UI from logic is crucial. 
 
 [ViewModelMain](https://github.com/PixiEditor/PixiEditor/blob/master/PixiEditor/ViewModels/ViewModelMain.cs) is considered entry point of program. It is a DataContext to MainWindow, all initialization happens there.
 
+## List of useful guides
+
+[Building a Tool](https://github.com/PixiEditor/PixiEditor/wiki/Building-a-Tool) - Covers basics of the tool system.
+
 ## Got stuck?
 
 We are continuously expanding docs, so expect more materials there, and of course, you are more than welcome to contribute!
