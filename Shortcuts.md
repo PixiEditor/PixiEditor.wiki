@@ -10,7 +10,7 @@ There are many shortcuts in PixiEditor, you can find most of them here.
 * `R` - Rectangle
 * `C` - Circle
 * `L` - Line
-* `G`, - Bucket
+* `G` - Bucket
 * `U` - Brightness
 * `V` - Move
 * `M` Select
