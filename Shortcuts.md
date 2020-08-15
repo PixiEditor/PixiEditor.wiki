@@ -4,6 +4,8 @@ There are many shortcuts in PixiEditor, you can find most of them here.
 
 ## Tools
 
+Hold any of the following shortcuts to use it temporarily, release to switch back to the original one.
+
 * `B` - Pen
 * `E` - Earser
 * `O` - ColorPicker
