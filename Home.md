@@ -2,7 +2,7 @@ Welcome to the PixiEditor wiki!
 
 # Help
 
-Didn't found solution to your problem? Feel free to ask us on [Discord](https://discord.com/invite/qSRMYmq)
+Didn't found a solution to your problem? Feel free to ask us on [Discord](https://discord.com/invite/qSRMYmq)
 
 # Contribute
 
