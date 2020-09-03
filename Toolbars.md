@@ -52,6 +52,6 @@ public class ExampleTool : BitmapOperationTool
 
 # Settings
 
-Docs about Settings coming soon!
+To learn about Settings, check out [this guide](https://github.com/PixiEditor/PixiEditor/wiki/Toolbar-Settings)
 
 All available toolbars can be found in [PixiEditor.Models.Tools.ToolSettings.Toolbars namespace](https://github.com/PixiEditor/PixiEditor/tree/master/PixiEditor/Models/Tools/ToolSettings/Toolbars)
