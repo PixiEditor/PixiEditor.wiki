@@ -15,7 +15,8 @@ Hold any of the following shortcuts to use it temporarily, release to switch bac
 * `G` - Bucket
 * `U` - Brightness
 * `V` - Move
-* `M` Select
+* `M` - Select
+* `Z` - Zoom
 
 ## Editor
 
@@ -33,6 +34,10 @@ Hold any of the following shortcuts to use it temporarily, release to switch bac
 * `Delete` - Delete selected pixels
 * `Ctrl + Shift + I` - Resize Document
 * `Ctrl + Shift + C` - Resize Canvas
+* `]` - Increase tool size by 1
+* `[` - Decrease tool size by 1
+* `F11` - Maximize window
+
 
 ## File
 
