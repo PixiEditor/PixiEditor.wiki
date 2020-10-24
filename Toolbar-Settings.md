@@ -1,3 +1,7 @@
+# Note
+
+Since version 0.1.3.2, Settings are typed, this guide is still relevant, but syntax might vary.
+
 # Introduction
 
 [Setting](https://github.com/PixiEditor/PixiEditor/blob/master/PixiEditor/Models/Tools/ToolSettings/Settings/Setting.cs) is a core part of [Toolbars](https://github.com/PixiEditor/PixiEditor/wiki/Toolbars), Setting can be a simple CheckBox or a complex Color Picker. Every setting consist of:
@@ -5,7 +9,7 @@
 - `Name` - A unique id, that allows identifying the setting and share values between toolbars.
 - `Value` - A result value of the setting.
 - `SettingControl` - UI part of Setting, a WPF Control.
-- `Label` (optional) - Label for Setting, appears on the left from control
+- `Label` (optional) - Label for Setting, appears on the left from the control
 
 # Pre-made Settings
 
