@@ -16,11 +16,12 @@ Hold any of the following shortcuts to use it temporarily, release to switch bac
 * `U` - Brightness
 * `V` - Move
 * `M` - Select
+* `H` - Move Viewport Tool
 * `Z` - Zoom
 
 ## Editor
 
-* `Shift + Left Mouse Button` - Move Viewport
+* `Scroll Mouse Button` - Move Viewport (Switch to Move Viewport Tool)
 * `Scroll Wheel` - Zoom Viewport
 * `X` - Swap Colors
 * `Ctrl + Z` - Undo
