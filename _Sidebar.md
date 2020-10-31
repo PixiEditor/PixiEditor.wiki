@@ -9,6 +9,7 @@
 - [Building a Tool](https://github.com/PixiEditor/PixiEditor/wiki/Building-a-Tool)
 - [Toolbars](https://github.com/PixiEditor/PixiEditor/wiki/Toolbars)
 - [Toolbar Settings](https://github.com/PixiEditor/PixiEditor/wiki/Toolbar-Settings)
+- [File specification of .pixi format](https://github.com/PixiEditor/PixiEditor/wiki/File-specification-of-.pixi-format)
 
 # Other 🔍
 
