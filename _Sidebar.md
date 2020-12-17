@@ -10,6 +10,7 @@
 - [Toolbars](https://github.com/PixiEditor/PixiEditor/wiki/Toolbars)
 - [Toolbar Settings](https://github.com/PixiEditor/PixiEditor/wiki/Toolbar-Settings)
 - [File specification of .pixi format](https://github.com/PixiEditor/PixiEditor/wiki/File-specification-of-.pixi-format)
+- [Extension Development](https://github.com/PixiEditor/PixiEditor/wiki/Extensions-Development)
 
 # Other 🔍
 
