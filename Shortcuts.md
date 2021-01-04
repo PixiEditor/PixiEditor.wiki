@@ -42,11 +42,11 @@ Hold any of the following shortcuts to use it temporarily, release to switch bac
 
 ## File
 
-* `O` - Open New File
+* `Ctrl + O` - Open File
 * `Ctrl + Shift + Alt + S` - Export File
 * `Ctrl + S` - Save File
 * `Ctrl + Shift + S` - Save File as...
-* `Ctrl + N` - Open File
+* `Ctrl + N` - New File
 
 
 ## Tools specific shortcuts
