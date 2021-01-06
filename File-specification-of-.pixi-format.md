@@ -2,6 +2,8 @@
 
 This guide contains information about reading, saving .pixi files, and the data they contain.
 
+# **WARNING** This guide is outdated, Version 0.1.4.0 implements a brand new .pixi file format and are not compatible with the old BinarySerializer.
+
 # What is a .pixi file format?
 
 `.pixi` file is a file that contains data about the image document created in PixiEditor, it allows continue work on an image with all the work specified editor settings, such as swatches and layers. It's something like `.psd` file for Photoshop and `.ai` for Adobe Illustrator.
@@ -39,7 +41,7 @@ At the moment of writing this guide (version 0.1.3.5), the `.pixi` file contains
 
 PixiEditor uses [BinarySerialization](https://github.com/PixiEditor/PixiEditor/blob/master/PixiEditor/Models/IO/BinarySerialization.cs) to save `SerializableDocument` into `.pixi` file. 
 
-To decode it, you must use the correct version of `SerializableDocument` and `SerializableLayer` to get the most of the file. At the moment _all_ `.pixi` files are compatible with each PixiEditor Version (0.1+), so you don't need to worry about compatibility, however, this might change in the future, and if so, it will be noted here. 
+To decode it, you must use the correct version of `SerializableDocument` and `SerializableLayer` to get the most of the file. ~At the moment _all_ `.pixi` files are compatible with each PixiEditor Version (0.1+), so you don't need to worry about compatibility, however, this might change in the future, and if so, it will be noted here.~ **Incompatible with version 0.1.4.0+**
 
 All you have to do is to use [BinarySerialization](https://github.com/PixiEditor/PixiEditor/blob/master/PixiEditor/Models/IO/BinarySerialization.cs) `ReadFromBinaryFile<T>(string path)` where `T` is a `SerializableDocument`.
 
