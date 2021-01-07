@@ -15,4 +15,5 @@
 # Other 🔍
 
 - [FAQ](https://github.com/PixiEditor/PixiEditor/wiki/FAQ)
+- [Gallery](https://github.com/PixiEditor/PixiEditor/wiki/Gallery)
 - [Third party licenses](https://github.com/PixiEditor/PixiEditor/wiki/Third-party-licenses)
