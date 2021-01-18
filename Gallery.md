@@ -3,6 +3,7 @@
 ### Made by [Equbuxu](https://github.com/Equbuxu)
 
 <img src="https://user-images.githubusercontent.com/25402427/103927089-1ba91f00-511a-11eb-8f44-f778f5ea57b7.png"/>
+<img src="https://user-images.githubusercontent.com/25402427/104895805-9d007d00-5976-11eb-9036-2acb8e5b9f11.png"/>
 
 ### Made by [flabbet](https://github.com/flabbet)
 
