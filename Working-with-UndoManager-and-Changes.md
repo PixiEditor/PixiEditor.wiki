@@ -63,3 +63,21 @@ public int Number
     }
 }
 ```
+
+# Different types of Change
+
+## Property-based change
+
+This is the most basic change type. It sets the property value on `Undo` and `Redo`.
+
+```csharp
+public Change(string property, object oldValue, object newValue, string description = "", object root = null)
+```
+
+- `property` is the name of the property that is affected, dot format is supported (ex. `NumberStore.Number`)
+- `oldValue` is the value before the property was changed
+- `newValue` is the value after the property was changed
+- `description` is the description of the change, it's just a documentation
+- `root` is the parent class that contains property, default is null, which points to PixiEditor `UndoChanges` property containing class (while writing this doc, it's: `ViewModelMain.Current.UndoSubViewModel`)
+
+[Example is shown above](##AddUndoChange)
