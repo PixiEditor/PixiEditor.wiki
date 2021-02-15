@@ -80,4 +80,4 @@ public Change(string property, object oldValue, object newValue, string descript
 - `description` is the description of the change, it's just a documentation
 - `root` is the parent class that contains property, default is null, which points to PixiEditor `UndoChanges` property containing class (while writing this doc, it's: `ViewModelMain.Current.UndoSubViewModel`)
 
-[Example is shown above](##AddUndoChange)
+[Example is shown above](#AddUndoChange)
