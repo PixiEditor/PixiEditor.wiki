@@ -127,3 +127,10 @@ public void RemovePixelProcess(object[] arguments)
     }
 }
 ```
+
+In this example, we are setting the pixel at some Coordinates to black, we have 2 methods that are used in undo, they are called processes, One is basically a wrapper for `SetPixelToBlack` with `object[] arguments` and second Undoes the setting pixel with `lastColor` which is red.
+
+## StorageBasedChange
+
+Some actions are unreversible, and cannot be recreated without saving the bitmap somewhere, that's where `StorageBasedChange` comes in. This change saves selected layers on the disk.
+
