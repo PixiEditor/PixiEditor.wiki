@@ -90,4 +90,40 @@ This type of change is significantly different from a property-based one. It doe
  public Change(Action<object[]> reverseProcess, object[] reverseArguments, Action<object[]> process, object[] processArguments, string description = "")
 ```
 
-In this constructor, we have `reverseProcess`, `reverseArguments`, `process` and `processArguments`. The reverse process is a function that is called on `Undo` and the process is a function called on `Redo`. They both are Actions with `object[]` arguments.
+In this constructor, we have `reverseProcess`, `reverseArguments`, `process` and `processArguments`. The reverse process is a function that is called on `Undo` and the process is a function called on `Redo`. They both are Actions with `object[]` arguments. This kind of Undo is for more complex cases, where simple property changing isn't enough. PixiEditor mainly uses them, since working with images is a challenging task, and we do not store whole bitmaps in memory.
+
+Example
+
+```csharp
+
+public WriteableBitmap Bitmap { get; set; }
+
+public void SetBlackPixel(Coordinates position)
+{
+    object[] processArgs = new object[] { position };
+    object[] reverseProcessArgs = new object[] { position, Colors.Red };
+    UndoManager.AddUndoChange(new Change(RemovePixelProcess, reverseProcessArgs, SetPixelProcess, processArgs, "Set pixel to black"));
+    SetPixelToBlack(position);
+}
+
+public void SetPixelToBlack(Coordinates position)
+{
+    Bitmap.SetPixel(pixelPosition.X, pixelPosition.Y, Colors.Black);
+}
+
+public void SetPixelProcess(object[] arguments)
+{
+    if (arguments.Length > 0 && arguments[0] is Coordinates pixelPosition)
+    {
+        SetPixelToBlack(pixelPosition);
+    }
+}
+
+public void RemovePixelProcess(object[] arguments)
+{
+    if (arguments.Length > 1 && arguments[0] is Coordinates pixelPosition && arguments[1] is Color lastColor)
+    {
+        Bitmap.SetPixel(pixelPosition.X, pixelPosition.Y, lastColor);
+    }
+}
+```
