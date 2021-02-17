@@ -81,3 +81,13 @@ public Change(string property, object oldValue, object newValue, string descript
 - `root` is the parent class that contains property, default is null, which points to PixiEditor `UndoChanges` property containing class (while writing this doc, it's: `ViewModelMain.Current.UndoSubViewModel`)
 
 [Example is shown above](#AddUndoChange)
+
+## Process-based change
+
+This type of change is significantly different from a property-based one. It doesn't set any values by itself, but rather executes a defined process (method/function/Action) on `Undo` and `Redo`.
+
+```csharp
+ public Change(Action<object[]> reverseProcess, object[] reverseArguments, Action<object[]> process, object[] processArguments, string description = "")
+```
+
+In this constructor, we have `reverseProcess`, `reverseArguments`, `process` and `processArguments`. The reverse process is a function that is called on `Undo` and the process is a function called on `Redo`. They both are Actions with `object[]` arguments.
