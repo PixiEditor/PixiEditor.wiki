@@ -23,3 +23,5 @@ Most important is the MVVM design pattern. Separating UI from logic is crucial. 
 [Building a Tool](https://github.com/PixiEditor/PixiEditor/wiki/Building-a-Tool) - Covers basics of the tool system.
 
 [Toolbars](https://github.com/PixiEditor/PixiEditor/wiki/Toolbars) - How they work and how to create them
+
+[Undo system](https://github.com/PixiEditor/PixiEditor/wiki/Working-with-UndoManager-and-Changes) - Understanding jow to add new undo changes and how do they work
