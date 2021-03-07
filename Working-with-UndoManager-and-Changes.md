@@ -1,5 +1,3 @@
-# ❗ Page is WIP ❗
-
 # About
 
 PixiEditor utilizes a quite complex undo system, yet easy to use after understanding a few concepts. The editor itself handles almost all the hard work and unless you are building some complex tool, implementing new things should come with ease.
@@ -134,3 +132,94 @@ In this example, we are setting the pixel at some Coordinates to black, we have 
 
 Some actions are unreversible, and cannot be recreated without saving the bitmap somewhere, that's where `StorageBasedChange` comes in. This change saves selected layers on the disk.
 
+This class is basically a wrapper for normal Change, that injects some logic into `ReverseProcess` (undo) and `Process` (redo). Either you choose to save layers on each `Undo()` or `Redo()`, StorageBasedChange supports both approaches.
+
+First, you need to construct an object and provide layers, which you want to save with some additional parameters.
+
+The basic syntax looks like this: 
+
+```csharp
+StorageBasedChange(Document document, IEnumerable<Layer> layersToSave, bool saveOnStartup = true);
+```
+
+where
+
+`document` - is a Document that contains layers to save.
+
+`layers` - layers to save on disk
+
+`saveOnStartup` - if true, layers are saved on disk after object initialization (in the constructor).
+
+And the next this is to construct actual `Change`, which you can insert into `UndoManager` using `ToChange(...) function`.
+
+One of the method overloads looks like this
+
+```csharp
+public Change ToChange(Action<Layer[], UndoLayer[]> undoProcess, Action<object[]> redoProcess, object[] redoProcessParameters, string description = "")
+``` 
+
+Where
+
+`undoProcess` - is a method that will be executed on Undo, it needs to have 2 parameters and doesn't return anything. Both parameters are connected with restored layers from the disk.
+
+The first parameter is a `Layer[]`, these layer array is loaded from disk, and you can do whatever with them.
+
+The Second parameter is a UndoLayer[], this class contains information about the layer before saving, this is required since `StorageBasedUndo` saves only layer bitmap on disk (as a PNG).
+
+
+`redoProcess` - is a basic method with object[] parameters, same as a normal Change process, but before calling this function, `StorageBasedUndo` saves layers on disk again.
+
+`redoProcessParameters` - arguments for `redoProcess`
+
+`description` - description of undo.
+
+There are a few more overloads, one which swaps `Undo` with `Redo`, so you save layers on disk on `Redo` and restore on `Undo`, another adds the possibility to attach custom parameters to `Undo` etc.
+
+Example of add layer undo (taken directly from PixiEditor).
+
+```csharp
+
+ StorageBasedChange storageChange = new StorageBasedChange(this, new[] { Layers[^1] }, false); //Constructing StorageBasedChange with last layer in Layers array
+
+UndoManager.AddUndoChange(
+    storageChange.ToChange(
+    RemoveLayerProcess,
+    new object[] { Layers[^1].LayerGuid },
+    RestoreLayersProcess,
+    "Add layer"));
+
+private void RestoreLayersProcess(Layer[] layers, UndoLayer[] layersData)
+        {
+            for (int i = 0; i < layers.Length; i++)
+            {
+                Layer layer = layers[i];
+
+                Layers.Insert(layersData[i].LayerIndex, layer);
+                if (layersData[i].IsActive)
+                {
+                    SetActiveLayer(Layers.IndexOf(layer));
+                }
+            }
+        }
+
+private void RemoveLayerProcess(object[] parameters)
+        {
+            if (parameters != null && parameters.Length > 0 && parameters[0] is Guid layerGuid)
+            {
+                Layer layer = Layers.First(x => x.LayerGuid == layerGuid);
+                int index = Layers.IndexOf(layer);
+                bool wasActive = layer.IsActive;
+                Layers.Remove(layer);
+
+                if (wasActive || ActiveLayerIndex >= index)
+                {
+                    SetNextLayerAsActive(index);
+                }
+            }
+        }
+
+```
+
+# Summary
+
+Undo system is quite complex, there are a lot of variations and possibilities, you've learned from this guide about most important aspects, you can find out more examples in source code and tests (they are a great source of knowledge!).
