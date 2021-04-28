@@ -1,0 +1,5 @@
+# Privacy policy
+
+Our policy is very simple, we don't store _any_ of your data, everything you do in PixiEditor stays on your computer. The only thing PixiEditor uses internet access for is to check updates. You can disable that option as well.
+
+# **You are in control of your data, we don't have any access to it**
