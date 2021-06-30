@@ -1,4 +1,4 @@
-# ⚠️PixiEditor wiki has been moved to [pixieditor.net](https://pixieditor.net)⚠️
+# ⚠️PixiEditor wiki has been moved to [pixieditor.net](https://pixieditor.net/docs/introduction)⚠️
 
 ## Got stuck?
 
