@@ -1,3 +1,5 @@
+# ⚠️PixiEditor wiki has been moved to [pixieditor.net](https://pixieditor.net)⚠️
+
 Welcome to the PixiEditor wiki!
 
 # Help
@@ -6,5 +8,5 @@ Didn't found a solution to your problem? Feel free to ask us on [Discord](https:
 
 # Contribute
 
-Want to work on source code? [Start here](https://github.com/PixiEditor/PixiEditor/wiki/Start-here)
+Want to work on source code? [Start here](https://github.com/PixiEditor/PixiEditor/wiki/Start-here)~~
 
