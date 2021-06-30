@@ -1,3 +1,5 @@
+# ⚠️PixiEditor wiki has been moved to [pixieditor.net](https://pixieditor.net)⚠️
+
 ## Got stuck?
 
 We are continuously expanding docs, so expect more materials there, and of course, you are more than welcome to contribute!
