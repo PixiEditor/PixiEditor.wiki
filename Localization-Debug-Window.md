@@ -18,6 +18,6 @@ The window also adds a POEditor integration.
 
 After entering the Key (which you can get from us) you can press Log in which loads the available languages.
 
-You can then select the your language and press Sync to download and select the language
+You can then select the your language and press Sync to download and select the language. You will have to press the sync button every time you make a change in POEditor
 
 ![SelectLanguage](https://user-images.githubusercontent.com/45312141/230230502-4ab8d567-eab6-426a-b825-d1ffc6442c5d.png)
