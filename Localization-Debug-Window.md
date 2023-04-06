@@ -14,10 +14,10 @@ You now have the option to switch between different view modes. Default is Value
 
 The window also adds a POEditor integration.
 
-![LocalizationWindow](https://user-images.githubusercontent.com/45312141/230230575-4ce6af6b-ca5d-4e29-b1dc-fa7dc35f7e2c.png)
+![LocalizationWindow](https://user-images.githubusercontent.com/45312141/230487574-920384b5-7594-4d95-b2f5-2119a2ecc868.png)
 
 After entering the Key (which you can get from us) you can press Log in which loads the available languages.
 
 You can then select the your language and press Sync to download and select the language. You will have to press the sync button every time you make a change in POEditor
 
-![SelectLanguage](https://user-images.githubusercontent.com/45312141/230230502-4ab8d567-eab6-426a-b825-d1ffc6442c5d.png)
+![SelectLanguage](https://user-images.githubusercontent.com/45312141/230488578-626124be-7677-401d-a39e-0091366d19d3.png)
