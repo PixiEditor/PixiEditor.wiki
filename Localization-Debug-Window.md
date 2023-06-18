@@ -20,4 +20,5 @@ After entering the Key (which you can get from us) you can press Log in which lo
 
 You can then select the your language and press Sync to download and select the language. You will have to press the sync button every time you make a change in POEditor
 
-![SelectLanguage](https://user-images.githubusercontent.com/45312141/230488578-626124be-7677-401d-a39e-0091366d19d3.png)
+![](https://github.com/PixiEditor/PixiEditor/assets/45312141/0834146f-e14d-4c93-b563-dba9cce67e02)
+![](https://github.com/PixiEditor/PixiEditor/assets/45312141/8823ee47-cbcb-403c-8c46-6d8e40e51142)
